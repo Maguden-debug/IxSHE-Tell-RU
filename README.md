@@ -15,8 +15,8 @@
 Русификатор делался под **Steam-версию с официальным 18+ патчем от издателя NekoNyan** (бесплатно доступен на сайте `nekonyansoft.com`). На базовой цензурированной версии без патча возможны баги в вырезанных сценах и галерее.
 
 ## Скачать
-* **[Google Диск (зеркало)](-SOON-)**
-* **[Руководство в Steam](-SOON-)**
+* **[Google Диск (зеркало)](https://drive.google.com/file/d/1MkiwIcPH2vZHU3S8JVpqScBaM_APgHCd/view?usp=drive_link)**
+* **[Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3850119270)**
 
 ## Установка
 1. Убедись, что установлена Steam-версия игры и официальный 18+ патч от NekoNyan.
