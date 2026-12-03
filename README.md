@@ -28,11 +28,11 @@
 **Удаление:** просто удали файл `root.pfs.012` из папки с игрой — вернётся оригинальный язык.
 
 ## Скриншоты
-![Титульный экран](/screenshots/01_title.jpg)
-![Диалог](/screenshots/02_dialog.jpg)
-![Карточка героини](/screenshots/03_card.jpg)
-![Сохранения](/screenshots/04_save.jpg)
-![Настройки голосов](/screenshots/05_voice.jpg)
+![Титульный экран](screenshots/01_title.png)
+![Диалог](screenshots/02_dialog.png)
+![Карточка героини](screenshots/03_card.png)
+![Сохранения](screenshots/04_save.png)
+![Настройки голосов](screenshots/05_voice.png)
 
 ## Обратная связь
 Если нашёл опечатку, кривую фразу или баг — пиши в Telegram: [@Maguden_kun](https://t.me/Maguden_kun)  
