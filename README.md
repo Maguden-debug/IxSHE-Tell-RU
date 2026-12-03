@@ -35,5 +35,5 @@
 ![Настройки голосов](screenshots/05_voice.jpg)
 
 ## Обратная связь
-Если нашёл опечатку, кривую фразу или баг — пиши в Telegram: [@MaguDenKun](https://t.me/Maguden_kun)  
+Если нашёл опечатку, кривую фразу или баг — пиши в Telegram: [@Maguden_kun](https://t.me/Maguden_kun)  
 Новости, обновления и другие переводы: [@Maguden_kun_arts](https://t.me/Maguden_kun_arts)
